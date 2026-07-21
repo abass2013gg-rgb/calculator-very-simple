@@ -24,4 +24,7 @@ function calculat(){
         res = num1 % num2
         result.textContent = "Result : " + res
     }
+    else {
+    result.textContent = "Pls Enter one of them(+,-,%,/,*)"
+    }
 }
